@@ -52,11 +52,13 @@ necesită acord separat cu Mistral AI.
 | 5 | **Qwen3-14B (4-bit)** | 14B | 32 GB | 8.2 GB | 32K tokeni | Apache 2.0 |
 | 6 | **Qwen3-32B (4-bit)** | 32B | 32 GB | 18 GB | 32K tokeni | Apache 2.0 |
 | 7 | **Mixtral 8x7B MoE (4-bit)** 🆕 | 46.7B (12.9B activi) | 64 GB | 26 GB | 32K tokeni | Apache 2.0 |
-| 8 | **Llama 3.3 70B (4-bit)** | 70B | 64 GB | 40 GB | 128K tokeni | Meta Community License |
+| 8 | **Muse Glimmer 30B (4-bit)** 🔥 | 30B | 32 GB | 19.4 GB | 131K tokeni | Apache 2.0 |
 | 9 | **Llama 3.1 405B Q4** 🆕 | 405B | 128 GB | 60 GB | 128K tokeni | Meta Community License |
 | 10 | **Mistral Large 123B (4-bit)** | 123B | 128 GB | 69 GB | 128K tokeni | Mistral AI Research |
 
 **Legendă:** ⭐ = model implicit pe dispozitive 8 GB; 🔥 = recomandat pentru analiză juridică
+
+> Muse Glimmer 30B înlocuiește Llama 3.3 70B ca model recomandat pentru LexPenal Engine: agentic (tool use, recuperare din eșec), context 131K, multimodal, Apache 2.0, ~2× mai rapid și rulează de la 32 GB RAM. Manifest: `muse-glimmer-30b-4bit.json`.
 
 ### Modele Worker (doar 32 GB+ RAM)
 | Model | Parametri | Dimensiune | Utilizare |

@@ -1,0 +1,129 @@
+{
+  "$schema": "https://raw.githubusercontent.com/raresmihailcristea-cmyk/lexpenal-models/main/schemas/model-manifest-v1.json",
+  "manifest_version": "1.0",
+  "model_id": "mlx-community/Muse-Glimmer-30B-4bit",
+  "name": "Muse Glimmer 30B (4-bit, agentic)",
+  "vendor": "Meta / mlx-community",
+  "architecture": {
+    "type": "dense-multimodal",
+    "description": "Model agentic 30B cu encoder de percepție (text+imagini), distilat din Muse Spark; construit pentru tool use, sarcini lungi și recuperare din eșec, rulare locală"
+  },
+  "parameters": {
+    "total_b": 30.0,
+    "active_b": 30.0,
+    "quantization": "Q4 (4-bit affine, group 64)",
+    "context_note": "reasoning configurabil (calitate vs viteză)"
+  },
+  "performance": {
+    "min_ram_gb": 32,
+    "recommended_ram_gb": 48,
+    "download_size_gb": 19.44,
+    "context_length_tokens": 131072,
+    "estimated_inference_speed_tokens_per_sec": "~2x Llama 3.3 70B pe același hardware"
+  },
+  "capabilities": {
+    "languages_supported": [
+      "en",
+      "ro",
+      "fr",
+      "de",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "pl"
+    ],
+    "multimodal_input": true,
+    "tool_use": true,
+    "configurable_reasoning": true
+  },
+  "license": {
+    "type": "Apache 2.0",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "commercial_use": true,
+    "modification_allowed": true,
+    "distribution_allowed": true,
+    "notes": "Apache 2.0 — fără restricțiile Meta Community License; redistribuire permisă."
+  },
+  "source": {
+    "huggingface_url": "https://huggingface.co/meta-models/Muse-Glimmer-30B",
+    "mlx_variant_url": "https://huggingface.co/mlx-community/Muse-Glimmer-30B-4bit"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 1570
+    },
+    {
+      "path": "README.md",
+      "bytes": 683
+    },
+    {
+      "path": "chat_template.jinja",
+      "bytes": 7167
+    },
+    {
+      "path": "config.json",
+      "bytes": 6796
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 148
+    },
+    {
+      "path": "model-00001-of-00004.safetensors",
+      "bytes": 5310085129,
+      "sha256": "72c99dc670867308f70aab212331e4dd0e19d46bf409a134da1848b9dbe47c91"
+    },
+    {
+      "path": "model-00002-of-00004.safetensors",
+      "bytes": 5366299665,
+      "sha256": "f2af4b82d578cee5eeeef3f0d3f139eae3adfc2fc2a27b52ec2ac5886e131cf4"
+    },
+    {
+      "path": "model-00003-of-00004.safetensors",
+      "bytes": 5343216475,
+      "sha256": "2892bb7971d20a7ecfd84a51404e0ae1f0863580562ccef58fdf444da25bc5a2"
+    },
+    {
+      "path": "model-00004-of-00004.safetensors",
+      "bytes": 3395202844,
+      "sha256": "6496c62ac6a229be31c784835c43077224e80750182c2693e29c08ddae455a31"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "bytes": 218191
+    },
+    {
+      "path": "processor_config.json",
+      "bytes": 395
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 28129897,
+      "sha256": "c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 79985
+    }
+  ],
+  "verification": {
+    "sha256_checksum": "e7581a60367687d94a3737f5358d6b452c141761f03251b97ded57b7dd92f19b",
+    "sha256_method": "sha256(concatenarea sha256-urilor LFS per fișier, în ordinea alfabetică a căilor)",
+    "ed25519_signature": "twh367D37I2+X9S4O2sJuTfOIfBJV3vPMl7ZLtbv5cE8qx5Zx5Eaz3vyhf/uhEWUJ7FZpp16U4G0o7HYkvQaBQ==",
+    "verified_by": "LexPenalAI Model Security",
+    "verified_at": "2026-08-15T00:00:00Z",
+    "verification_notes": "Checksum-urile per fișier provin din metadatele LFS ale repo-ului mlx-community; aplicația verifică fișierele descărcate contra acestora."
+  },
+  "lexpenal_integration": {
+    "swift_catalog_id": "mlx-community/Muse-Glimmer-30B-4bit",
+    "tier": "32+ GB (Engine)",
+    "use_in_app": "modelul recomandat pentru LexPenal Engine: analize juridice cu conformitate ridicată pe instrucțiuni, context 131K pentru dosare întregi; înlocuiește Llama 3.3 70B ca implicit",
+    "replaces": "mlx-community/Llama-3.3-70B-Instruct-4bit"
+  },
+  "download_instructions": {
+    "method": "Descărcare automată prin LexPenal Engine (POST /engine/download) sau Hugging Face Hub",
+    "command_example": "huggingface-cli download mlx-community/Muse-Glimmer-30B-4bit --local-dir ./muse-glimmer-30b-4bit"
+  }
+}
