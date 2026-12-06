@@ -12,8 +12,8 @@
     "quantization": "4-bit"
   },
   "performance": {
-    "min_ram_gb": 32,
-    "recommended_ram_gb": 32,
+    "min_ram_gb": 8,
+    "recommended_ram_gb": 16,
     "download_size_gb": 1.1,
     "context_length_tokens": 32768,
     "estimated_inference_speed_tokens_per_sec": "~30-45 t/s (Apple M-series)"
@@ -37,8 +37,8 @@
     "huggingface_url": "https://huggingface.co/mlx-community/Qwen3-1.7B-4bit"
   },
   "verification": {
-    "sha256_checksum": "d52e597fe8048b0f1186670b52c04f5562e725c590987ac799ef5506c00de475",
-    "ed25519_signature": "gRu14PPh+BFiqUqzAQjS4rejsuEA18NbhdDHou+raeG7A+INaPhHEHPlcL54JhstYFO5U76c/GyqK9wbYusVAA==",
+    "sha256_checksum": "4b7913dcb570763a7cfe647bc445af110aea8186e49d1e3c3108550cfb211258",
+    "ed25519_signature": "5//RsEdjjLNVPAzJYOd9xWCO2duDpK9M2Lvv6+geYiAbydurXecOaWjqfV2klruskOJJYT+Cewb6e3AI8vxGDg==",
     "verification_notes": "SHA256 per fișier, preluat din Git LFS de la sursă (lfs.oid ESTE SHA256-ul conținutului). `sha256_checksum` e rezumatul stabil peste toate fișierele: se schimbă dacă se schimbă oricare dintre ele. Aplicația verifică FIECARE fișier în parte — un singur checksum nu poate descrie un model cu mai multe shard-uri, iar verificarea veche, care compara toate fișierele cu aceeași valoare, nu putea trece niciodată.",
     "files": [
       {

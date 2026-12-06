@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/raresmihailcristea-cmyk/lexpenal-models/main/schemas/model-manifest-v1.json",
+  "manifest_version": "1.0",
+  "model_id": "mlx-community/Muse-Glimmer-30B-4bit",
+  "name": "Muse Glimmer 30B (4-bit, agentic)",
+  "vendor": "Meta / mlx-community",
+  "architecture": {
+    "type": "dense-multimodal",
+    "description": "Model agentic 30B cu encoder de percepție (text+imagini), distilat din Muse Spark; construit pentru tool use, sarcini lungi și recuperare din eșec, rulare locală"
+  },
+  "parameters": {
+    "total_b": 30.0,
+    "active_b": 30.0,
+    "quantization": "4-bit"
+  },
+  "performance": {
+    "min_ram_gb": 32,
+    "recommended_ram_gb": 48,
+    "download_size_gb": 19.44,
+    "context_length_tokens": 131072,
+    "estimated_inference_speed_tokens_per_sec": "~2x Llama 3.3 70B pe același hardware"
+  },
+  "capabilities": {
+    "languages_supported": [
+      "en",
+      "ro",
+      "fr",
+      "de",
+      "es",
+      "it",
+      "pt",
+      "nl",
+      "pl"
+    ],
+    "suitable_for": [
+      "analize juridice agentice prin LexPenal Engine (context 131K, tool use)"
+    ]
+  },
+  "license": {
+    "type": "Apache License 2.0",
+    "url": "https://www.apache.org/licenses/LICENSE-2.0",
+    "commercial_use": true
+  },
+  "source": {
+    "huggingface_url": "https://huggingface.co/mlx-community/Muse-Glimmer-30B-4bit",
+    "mlx_variant_url": "https://huggingface.co/mlx-community/Muse-Glimmer-30B-4bit"
+  },
+  "verification": {
+    "sha256_checksum": "39f145e215138b4751b7ed84000512edc5e3427cd8feb12cee46b742fe0da3d1",
+    "ed25519_signature": "izQtESiTvaDupNccSbQfVQA7/AiJa4tvHVGAHQkaOXEem/0CVAKv+E7UiwBkQ0pZPbKy6HKypamf740R8YB3AA==",
+    "files": [
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "sha256": "72c99dc670867308f70aab212331e4dd0e19d46bf409a134da1848b9dbe47c91",
+        "size_bytes": 5310085129
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "sha256": "f2af4b82d578cee5eeeef3f0d3f139eae3adfc2fc2a27b52ec2ac5886e131cf4",
+        "size_bytes": 5366299665
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "sha256": "2892bb7971d20a7ecfd84a51404e0ae1f0863580562ccef58fdf444da25bc5a2",
+        "size_bytes": 5343216475
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "sha256": "6496c62ac6a229be31c784835c43077224e80750182c2693e29c08ddae455a31",
+        "size_bytes": 3395202844
+      },
+      {
+        "path": "tokenizer.json",
+        "sha256": "c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d",
+        "size_bytes": 28129897
+      }
+    ],
+    "checksum_source": "huggingface-lfs-oid",
+    "verification_notes": "SHA256 per fișier, preluat din Git LFS de la sursă (lfs.oid ESTE SHA256-ul conținutului). `sha256_checksum` e rezumatul stabil peste toate fișierele: se schimbă dacă se schimbă oricare dintre ele. Aplicația verifică FIECARE fișier în parte — un singur checksum nu poate descrie un model cu mai multe shard-uri, iar verificarea veche, care compara toate fișierele cu aceeași valoare, nu putea trece niciodată."
+  },
+  "lexpenal_integration": {
+    "swift_catalog_id": "mlx-community/Muse-Glimmer-30B-4bit",
+    "tier": "32+ GB (Engine)",
+    "use_in_app": "model agentic 30B pentru LexPenal Engine: analize juridice cu conformitate ridicată pe instrucțiuni și context 131K pentru dosare întregi"
+  },
+  "download_instructions": {
+    "method": "Hugging Face Hub (automat, prin LexPenal Engine / runtime-ul MLX din aplicație)",
+    "expected_files": [
+      "*.safetensors",
+      "config.json",
+      "tokenizer.json"
+    ]
+  }
+}

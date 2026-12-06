@@ -1,0 +1,102 @@
+{
+  "$schema": "https://raw.githubusercontent.com/raresmihailcristea-cmyk/lexpenal-models/main/schemas/model-manifest-v1.json",
+  "manifest_version": "1.0",
+  "model_id": "mlx-community/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-OptiQ-4bit",
+  "name": "Nemotron 3.5 Lightning 30B-A3B (4-bit)",
+  "vendor": "NVIDIA / mlx-community",
+  "architecture": {
+    "type": "MoE",
+    "description": "Arhitectură hibridă Mamba-Transformer MoE (30B total / 3B activi per token, OptiQ 4-bit) cu context extins 262K pentru dosare voluminoase"
+  },
+  "parameters": {
+    "total_b": 30.0,
+    "active_b": 3.0,
+    "quantization": "4-bit"
+  },
+  "performance": {
+    "min_ram_gb": 32,
+    "recommended_ram_gb": 48,
+    "download_size_gb": 22.83,
+    "context_length_tokens": 262144,
+    "estimated_inference_speed_tokens_per_sec": "~40-70 t/s (Apple Silicon 32+ GB)"
+  },
+  "capabilities": {
+    "languages_supported": [
+      "en",
+      "ro",
+      "fr",
+      "de",
+      "es",
+      "it"
+    ],
+    "suitable_for": [
+      "analiză rapidă pe context lung (262K) prin LexPenal Engine"
+    ]
+  },
+  "license": {
+    "type": "NVIDIA Open Model License",
+    "url": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+    "commercial_use": true
+  },
+  "source": {
+    "huggingface_url": "https://huggingface.co/mlx-community/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-OptiQ-4bit",
+    "mlx_variant_url": "https://huggingface.co/mlx-community/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-OptiQ-4bit"
+  },
+  "verification": {
+    "sha256_checksum": "6d5fb7f4add39ff9722ddd49f1807b09b9c44fd7a110c50707d7485252ab0d1d",
+    "ed25519_signature": "Jh7gOrdkBFyzOBaSnoxcMljPln8psUIN/Zs6z50P+SJVN84P/xDyYRTbWDo570xXpls1rTd/VyPUme4USHY2DA==",
+    "files": [
+      {
+        "path": "model-00001-of-00005.safetensors",
+        "sha256": "e5f068b4875348f13f71ae78cb8757f6c35ae4e8b53079fb26e0798675746cc6",
+        "size_bytes": 5359226128
+      },
+      {
+        "path": "model-00002-of-00005.safetensors",
+        "sha256": "4987edc65fbe689f45f8e278fc903d555ef3925609e69efaca97e88b1600927c",
+        "size_bytes": 5078024462
+      },
+      {
+        "path": "model-00003-of-00005.safetensors",
+        "sha256": "1169b0ec4b3caeb0e35b0e1ace60ee101f315fcb4d5edcfe6c8d3afe6aa19716",
+        "size_bytes": 5161081767
+      },
+      {
+        "path": "model-00004-of-00005.safetensors",
+        "sha256": "b06024980b8a57c0d477cfe294c551c094ef3644d9440542e157b558a1541fc1",
+        "size_bytes": 5352494682
+      },
+      {
+        "path": "model-00005-of-00005.safetensors",
+        "sha256": "352d11f7e698e8c4ced9b2e011166ca7cc181935a459403be78ad68de7bb0ee9",
+        "size_bytes": 1114646267
+      },
+      {
+        "path": "optiq/mtp.safetensors",
+        "sha256": "af7826b78de7495ddf3970fb4cafbd95773cd2aea26ff623dc6e6b4490a90d90",
+        "size_bytes": 751235901
+      },
+      {
+        "path": "tokenizer.json",
+        "sha256": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+        "size_bytes": 17077484
+      }
+    ],
+    "checksum_source": "huggingface-lfs-oid",
+    "verification_notes": "SHA256 per fișier, preluat din Git LFS de la sursă (lfs.oid ESTE SHA256-ul conținutului). `sha256_checksum` e rezumatul stabil peste toate fișierele: se schimbă dacă se schimbă oricare dintre ele. Aplicația verifică FIECARE fișier în parte — un singur checksum nu poate descrie un model cu mai multe shard-uri, iar verificarea veche, care compara toate fișierele cu aceeași valoare, nu putea trece niciodată."
+  },
+  "lexpenal_integration": {
+    "swift_catalog_id": "mlx-community/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-OptiQ-4bit",
+    "tier": "32+ GB (Engine)",
+    "use_in_app": "alternativă rapidă MoE pentru LexPenal Engine (30B/3B activi, context 262K) pentru parcurgerea volumelor mari de dosare"
+  },
+  "download_instructions": {
+    "method": "Hugging Face Hub (automat, prin LexPenal Engine)",
+    "expected_files": [
+      "*.safetensors",
+      "optiq/mtp.safetensors",
+      "config.json",
+      "tokenizer.json"
+    ]
+  }
+}

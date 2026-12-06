@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/raresmihailcristea-cmyk/lexpenal-models/main/schemas/model-manifest-v1.json",
+  "manifest_version": "1.0",
+  "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "name": "Qwen3-4B-Instruct-2507 (4-bit)",
+  "vendor": "Alibaba Cloud (Qwen) / mlx-community",
+  "architecture": {
+    "type": "dense"
+  },
+  "parameters": {
+    "total_b": 4.0,
+    "quantization": "4-bit"
+  },
+  "performance": {
+    "min_ram_gb": 11,
+    "recommended_ram_gb": 12,
+    "download_size_gb": 2.27,
+    "context_length_tokens": 16384,
+    "estimated_inference_speed_tokens_per_sec": "~18-30 t/s (iPhone 12 GB / Apple Silicon)"
+  },
+  "capabilities": {
+    "languages_supported": [
+      "en",
+      "ro",
+      "zh"
+    ],
+    "suitable_for": [
+      "analiză juridică și redactare pe dispozitive mobile (iPhone 12 GB RAM, context 16K)"
+    ]
+  },
+  "license": {
+    "type": "Apache License 2.0",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/main/LICENSE",
+    "commercial_use": true
+  },
+  "source": {
+    "huggingface_url": "https://huggingface.co/mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "mlx_variant_url": "https://huggingface.co/mlx-community/Qwen3-4B-Instruct-2507-4bit"
+  },
+  "verification": {
+    "sha256_checksum": "fae658c36c6b8af452a8e33cdcd9184b1ab0942e71e01a75a9c5dc30317c905b",
+    "ed25519_signature": "uuyDSAVfCM6Embly09HrA9LW7Hbsw3cRfDsDUu0DjU+VTOxA/Yq35WqR7dkvb/Bb5Arj4KHcpcVHFE+qx0FcDA==",
+    "files": [
+      {
+        "path": "model.safetensors",
+        "sha256": "2a73c6c248601ab904e035548abd8e6abb65ea27dcb5f342fb0a8910eb44173f",
+        "size_bytes": 2263022417
+      },
+      {
+        "path": "tokenizer.json",
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "size_bytes": 11422654
+      }
+    ],
+    "checksum_source": "huggingface-lfs-oid",
+    "verification_notes": "SHA256 per fișier, preluat din Git LFS de la sursă (lfs.oid ESTE SHA256-ul conținutului). `sha256_checksum` e rezumatul stabil peste toate fișierele: se schimbă dacă se schimbă oricare dintre ele. Aplicația verifică FIECARE fișier în parte — un singur checksum nu poate descrie un model cu mai multe shard-uri, iar verificarea veche, care compara toate fișierele cu aceeași valoare, nu putea trece niciodată."
+  },
+  "lexpenal_integration": {
+    "swift_catalog_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "tier": "iPhone 12 GB",
+    "use_in_app": "analiză pe probleme și redactare locală pe iPhone cu 12 GB RAM (context mobil limitat la 16K)"
+  },
+  "download_instructions": {
+    "method": "Hugging Face Hub (automat, prin runtime-ul MLX din aplicație)",
+    "expected_files": [
+      "*.safetensors",
+      "config.json",
+      "tokenizer.json"
+    ]
+  }
+}

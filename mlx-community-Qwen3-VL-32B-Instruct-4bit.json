@@ -1,0 +1,89 @@
+{
+  "$schema": "https://raw.githubusercontent.com/raresmihailcristea-cmyk/lexpenal-models/main/schemas/model-manifest-v1.json",
+  "manifest_version": "1.0",
+  "model_id": "mlx-community/Qwen3-VL-32B-Instruct-4bit",
+  "name": "Qwen3-VL-32B-Instruct (4-bit)",
+  "vendor": "Alibaba Cloud (Qwen) / mlx-community",
+  "architecture": {
+    "type": "dense-multimodal",
+    "description": "Model multimodal Qwen3-VL 32B (text + imagini) cu head_dim 128, implicit pentru LexPenal Engine pe macOS Apple Silicon"
+  },
+  "parameters": {
+    "total_b": 32.0,
+    "quantization": "4-bit"
+  },
+  "performance": {
+    "min_ram_gb": 32,
+    "recommended_ram_gb": 48,
+    "download_size_gb": 19.63,
+    "context_length_tokens": 131072,
+    "estimated_inference_speed_tokens_per_sec": "~12-20 t/s (Apple Silicon M2/M3/M4 Max/Ultra)"
+  },
+  "capabilities": {
+    "languages_supported": [
+      "en",
+      "ro",
+      "fr",
+      "de",
+      "zh"
+    ],
+    "suitable_for": [
+      "modelul implicit LexPenal Engine: analiză penală complexă, redactare și înțelegere documente scanate"
+    ]
+  },
+  "license": {
+    "type": "Apache License 2.0",
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-32B-Instruct/blob/main/LICENSE",
+    "commercial_use": true
+  },
+  "source": {
+    "huggingface_url": "https://huggingface.co/mlx-community/Qwen3-VL-32B-Instruct-4bit",
+    "mlx_variant_url": "https://huggingface.co/mlx-community/Qwen3-VL-32B-Instruct-4bit"
+  },
+  "verification": {
+    "sha256_checksum": "6cede954dcf39a10ecdc50bd8c74fa55f272a2fda4ce03ec9a628dea6a7a1619",
+    "ed25519_signature": "Yc6GRAajVWWiqU6JYmeee26aUEKz9QolZj3NNwCABhVnLvwh6nmhWCLw7ZFxOyGCHJvsV4F4LxS5R2vlQqxKCw==",
+    "files": [
+      {
+        "path": "model-00001-of-00004.safetensors",
+        "sha256": "c394a06527909c10f4aa7880166effe1f9304692f8ff3cbb8ccd5c3acc948e14",
+        "size_bytes": 5320786075
+      },
+      {
+        "path": "model-00002-of-00004.safetensors",
+        "sha256": "a79ba119a1010cd618623abf9a63183d5f5790c37ed950365ac26f8939949248",
+        "size_bytes": 5359012183
+      },
+      {
+        "path": "model-00003-of-00004.safetensors",
+        "sha256": "a2ad4fce32f0a385a1a2efbc1543051e1f7f40bb2700fbfa710ecb7939df8884",
+        "size_bytes": 5338391026
+      },
+      {
+        "path": "model-00004-of-00004.safetensors",
+        "sha256": "97c4a8051c6a0a4d2a9279741fa8a9462174704f75ff3ef8abd154c1afd8c2c1",
+        "size_bytes": 3602259399
+      },
+      {
+        "path": "tokenizer.json",
+        "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "size_bytes": 11422654
+      }
+    ],
+    "checksum_source": "huggingface-lfs-oid",
+    "verification_notes": "SHA256 per fișier, preluat din Git LFS de la sursă (lfs.oid ESTE SHA256-ul conținutului). `sha256_checksum` e rezumatul stabil peste toate fișierele: se schimbă dacă se schimbă oricare dintre ele. Aplicația verifică FIECARE fișier în parte — un singur checksum nu poate descrie un model cu mai multe shard-uri, iar verificarea veche, care compara toate fișierele cu aceeași valoare, nu putea trece niciodată."
+  },
+  "lexpenal_integration": {
+    "swift_catalog_id": "mlx-community/Qwen3-VL-32B-Instruct-4bit",
+    "tier": "32+ GB (Engine)",
+    "use_in_app": "modelul implicit pentru LexPenal Engine pe Mac (32+ GB RAM): analiză penală completă, raționament juridic solid și suport multimodal"
+  },
+  "download_instructions": {
+    "method": "Hugging Face Hub (automat, prin LexPenal Engine)",
+    "expected_files": [
+      "*.safetensors",
+      "config.json",
+      "tokenizer.json"
+    ]
+  }
+}
